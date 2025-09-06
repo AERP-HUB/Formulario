@@ -1,0 +1,12 @@
+Nombres: Aldo
+Apellidos: Roblero
+Edad: 19anios
+Estatura: 1.72
+Telefonos :961603711
+
+Nombres: Aldo
+Apellidos: Roblero
+Edad: 19 añosanios
+Estatura: 1.72
+Telefonos :9616037111
+
